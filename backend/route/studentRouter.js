@@ -44,7 +44,7 @@ router.post("/login",loginStudent);
 //     authMiddleware,
 //     roleMiddleware("admin"),
 //     deleteStudent);
-// router.post("/register",registerStudent);
+router.post("/register",registerStudent);
 // router.post("/upload",upload.single("file"),(req,res)=>{
 //     if(!req.file) {
 //         return res.status(400).json({message:"No file uploaded"});
